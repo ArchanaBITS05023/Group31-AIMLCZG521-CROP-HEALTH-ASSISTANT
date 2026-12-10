@@ -1,0 +1,58 @@
+[
+  {
+    "issue_id": "TOMATO-TLCV-01",
+    "crop": "tomato",
+    "symptom_keywords": [
+      "leaf curl",
+      "curling",
+      "yellowing",
+      "stunted growth",
+      "stunted"
+    ],
+    "suspected_condition": "Tomato Leaf Curl Virus (Vector-Borne)",
+    "severity_indicator": "high",
+    "extension_action": "Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit."
+  },
+  {
+    "issue_id": "TOMATO-BLIGHT-02",
+    "crop": "tomato",
+    "symptom_keywords": [
+      "brown lesions",
+      "dark spots",
+      "leaf spots",
+      "blight",
+      "wilting"
+    ],
+    "suspected_condition": "Early / Late Blight Complex",
+    "severity_indicator": "high",
+    "extension_action": "Avoid overhead irrigation late in the day, remove infected foliage debris, and request extension pathologist review."
+  },
+  {
+    "issue_id": "RICE-BLAST-01",
+    "crop": "rice",
+    "symptom_keywords": [
+      "yellow spots",
+      "spots",
+      "brown lesions",
+      "drying",
+      "yellowing"
+    ],
+    "suspected_condition": "Leaf Blast / Bacterial Leaf Blight",
+    "severity_indicator": "medium",
+    "extension_action": "Check field water management and excessive nitrogen top-dressing; log affected plots for extension scouting."
+  },
+  {
+    "issue_id": "COTTON-BOLL-03",
+    "crop": "cotton",
+    "symptom_keywords": [
+      "holes",
+      "bolls",
+      "chewed leaves",
+      "caterpillar",
+      "shedding"
+    ],
+    "suspected_condition": "Bollworm / Defoliator Infestation",
+    "severity_indicator": "medium",
+    "extension_action": "Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants."
+  }
+]

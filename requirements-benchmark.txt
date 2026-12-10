@@ -1,0 +1,5 @@
+-r requirements-llm.txt
+psutil>=5.9
+
+hf_transfer
+pandas
