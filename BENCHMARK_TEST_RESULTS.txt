@@ -1,0 +1,3 @@
+17 automated tests passed after benchmark extension.
+Rules baseline: 27/30, SC-07 failed on all three repeats.
+Live Qwen and updated browser UI not tested here.
