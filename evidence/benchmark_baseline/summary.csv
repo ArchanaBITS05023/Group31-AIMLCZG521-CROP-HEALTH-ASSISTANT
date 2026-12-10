@@ -1,0 +1,2 @@
+mode,scenarios,passed,passed_pct,crop_exact_pct,symptoms_exact_pct,area_exact_pct,summary_correct_pct,priority_correct_pct,turns,llm_calls,llm_invocation_pct,llm_errors,mean_turn_ms,median_turn_ms,load_seconds,gpu_allocated_after_load_mib,gpu_peak_allocated_mib,peak_sampled_process_rss_mib,device,dtype
+rules,30,27,90.0,100.0,90.0,100.0,90.0,90.0,51,0,0.0,0,0.228,0.208,,,,95.77,CPU (rules),

@@ -1,0 +1,2267 @@
+{
+  "metadata": {
+    "mode": "rules",
+    "model": null,
+    "device": "CPU (rules)",
+    "dtype": null,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "torch": "2.10.0+cpu",
+      "transformers": null,
+      "accelerate": null,
+      "pydantic": "2.13.5",
+      "psutil": "7.2.2"
+    },
+    "gpu": null,
+    "load_seconds": null,
+    "gpu_allocated_after_load_mib": null,
+    "gpu_peak_allocated_mib": null,
+    "peak_sampled_process_rss_mib": 95.77,
+    "warmup_error": null,
+    "repeats": 3,
+    "decoding": null
+  },
+  "scenarios": [
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-01",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 1,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.6353960000069492
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-02",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.41565499998341693
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-03",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.21696650003377727
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-04",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 1,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.2877429999443848
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-05",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.1314984999680746
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-06",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.05690049988515966
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-07",
+      "crop_exact": true,
+      "symptoms_exact": false,
+      "area_exact": true,
+      "summary_correct": false,
+      "priority_correct": false,
+      "passed": false,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.13244900003428484
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-08",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 1,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.2539220001835929
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-09",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.2436070000157997
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-10",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.21521849987493624
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-01",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 1,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.3892450001785619
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-02",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.23126800010686566
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-03",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.2899214999843025
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-04",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 1,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.3121400000054564
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-05",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.2002060000450001
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-06",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.06661050008460734
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-07",
+      "crop_exact": true,
+      "symptoms_exact": false,
+      "area_exact": true,
+      "summary_correct": false,
+      "priority_correct": false,
+      "passed": false,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.12557899992771127
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-08",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 1,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.5656509999880655
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-09",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.24232449993633054
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-10",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.34651650003070245
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-01",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 1,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.24804300005598634
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-02",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.24382250001053762
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-03",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.30948549999720854
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-04",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 1,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.28046199986420106
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-05",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.10683100003916479
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-06",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.058577500112733105
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-07",
+      "crop_exact": true,
+      "symptoms_exact": false,
+      "area_exact": true,
+      "summary_correct": false,
+      "priority_correct": false,
+      "passed": false,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.13588499984962255
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-08",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 1,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.20448800000849587
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-09",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.2412430000049426
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-10",
+      "crop_exact": true,
+      "symptoms_exact": true,
+      "area_exact": true,
+      "summary_correct": true,
+      "priority_correct": true,
+      "passed": true,
+      "turns": 2,
+      "llm_calls": 0,
+      "llm_errors": 0,
+      "mean_turn_ms": 0.2224749999868436
+    }
+  ],
+  "turns": [
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-01",
+      "turn": 1,
+      "user": "My tomato crop has leaf curl across 2 hectares.",
+      "latency_ms": 0.6353960000069492,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-5A2A16):\n- Crop: Tomato\n- Observed Symptoms: leaf curl\n- Affected Area: 4.94 acres (2.0 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Tomato Leaf Curl Virus (Vector-Borne)\n- Recommended Extension Action: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": 4.94,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-TOM-5A2A16",
+        "crop": "tomato",
+        "symptoms": [
+          "leaf curl"
+        ],
+        "affected_area_acres": 4.94,
+        "affected_area_hectares": 2.0,
+        "field_location": "Not specified",
+        "suspected_condition": "Tomato Leaf Curl Virus (Vector-Borne)",
+        "triage_priority": "high",
+        "recommended_extension_action": "Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+        "officer_brief": "[EXT-TOM-5A2A16] Priority: HIGH | Crop: Tomato | Area: 4.94 acres (2.0 ha) | Location: Not specified. Observed symptoms: leaf curl. Preliminary reference match: Tomato Leaf Curl Virus (Vector-Borne). Recommended next step: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-02",
+      "turn": 1,
+      "user": "I noticed leaf curl in my field.",
+      "latency_ms": 0.5519599999388447,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (symptoms: leaf curl). To prepare the extension-office review summary, please share the affected crop name (for example, rice, tomato, or cotton) and the affected area (for example, 2.5 acres or 1 hectare).",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "affected_area_acres"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-02",
+      "turn": 2,
+      "user": "It is tomato across 2 hectares.",
+      "latency_ms": 0.27935000002798915,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-5A2A16):\n- Crop: Tomato\n- Observed Symptoms: leaf curl\n- Affected Area: 4.94 acres (2.0 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Tomato Leaf Curl Virus (Vector-Borne)\n- Recommended Extension Action: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": 4.94,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-TOM-5A2A16",
+        "crop": "tomato",
+        "symptoms": [
+          "leaf curl"
+        ],
+        "affected_area_acres": 4.94,
+        "affected_area_hectares": 2.0,
+        "field_location": "Not specified",
+        "suspected_condition": "Tomato Leaf Curl Virus (Vector-Borne)",
+        "triage_priority": "high",
+        "recommended_extension_action": "Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+        "officer_brief": "[EXT-TOM-5A2A16] Priority: HIGH | Crop: Tomato | Area: 4.94 acres (2.0 ha) | Location: Not specified. Observed symptoms: leaf curl. Preliminary reference match: Tomato Leaf Curl Virus (Vector-Borne). Recommended next step: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-03",
+      "turn": 1,
+      "user": "Cotton field has holes across 1 acre.",
+      "latency_ms": 0.2456899999287998,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-COT-9CC0BF):\n- Crop: Cotton\n- Observed Symptoms: holes\n- Affected Area: 1.0 acres (0.4 ha)\n- Triage Priority: MEDIUM\n- Suspected Condition (Preliminary): Bollworm / Defoliator Infestation\n- Recommended Extension Action: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+      "state": {
+        "slots": {
+          "crop": "cotton",
+          "symptoms": [
+            "holes"
+          ],
+          "affected_area_acres": 1.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-COT-9CC0BF",
+        "crop": "cotton",
+        "symptoms": [
+          "holes"
+        ],
+        "affected_area_acres": 1.0,
+        "affected_area_hectares": 0.4,
+        "field_location": "Not specified",
+        "suspected_condition": "Bollworm / Defoliator Infestation",
+        "triage_priority": "medium",
+        "recommended_extension_action": "Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+        "officer_brief": "[EXT-COT-9CC0BF] Priority: MEDIUM | Crop: Cotton | Area: 1.0 acres (0.4 ha) | Location: Not specified. Observed symptoms: holes. Preliminary reference match: Bollworm / Defoliator Infestation. Recommended next step: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-03",
+      "turn": 2,
+      "user": "Also seeing shedding and update the area to 6 acres.",
+      "latency_ms": 0.18824300013875472,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-COT-BCAE71):\n- Crop: Cotton\n- Observed Symptoms: holes, shedding\n- Affected Area: 6.0 acres (2.43 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Bollworm / Defoliator Infestation\n- Recommended Extension Action: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+      "state": {
+        "slots": {
+          "crop": "cotton",
+          "symptoms": [
+            "holes",
+            "shedding"
+          ],
+          "affected_area_acres": 6.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "update_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-COT-BCAE71",
+        "crop": "cotton",
+        "symptoms": [
+          "holes",
+          "shedding"
+        ],
+        "affected_area_acres": 6.0,
+        "affected_area_hectares": 2.43,
+        "field_location": "Not specified",
+        "suspected_condition": "Bollworm / Defoliator Infestation",
+        "triage_priority": "high",
+        "recommended_extension_action": "Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+        "officer_brief": "[EXT-COT-BCAE71] Priority: HIGH | Crop: Cotton | Area: 6.0 acres (2.43 ha) | Location: Not specified. Observed symptoms: holes, shedding. Preliminary reference match: Bollworm / Defoliator Infestation. Recommended next step: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-04",
+      "turn": 1,
+      "user": "My soybean has rust across 1 acre.",
+      "latency_ms": 0.2877429999443848,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-SOY-3E1047):\n- Crop: Soybean\n- Observed Symptoms: rust\n- Affected Area: 1.0 acres (0.4 ha)\n- Triage Priority: ROUTINE\n- Suspected Condition (Preliminary): Unclassified Field Observation (Requires Agronomist Inspection)\n- Recommended Extension Action: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+      "state": {
+        "slots": {
+          "crop": "soybean",
+          "symptoms": [
+            "rust"
+          ],
+          "affected_area_acres": 1.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-SOY-3E1047",
+        "crop": "soybean",
+        "symptoms": [
+          "rust"
+        ],
+        "affected_area_acres": 1.0,
+        "affected_area_hectares": 0.4,
+        "field_location": "Not specified",
+        "suspected_condition": "Unclassified Field Observation (Requires Agronomist Inspection)",
+        "triage_priority": "routine",
+        "recommended_extension_action": "Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+        "officer_brief": "[EXT-SOY-3E1047] Priority: ROUTINE | Crop: Soybean | Area: 1.0 acres (0.4 ha) | Location: Not specified. Observed symptoms: rust. Preliminary reference match: Unclassified Field Observation (Requires Agronomist Inspection). Recommended next step: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-05",
+      "turn": 1,
+      "user": "What symptoms are in the guidance catalog for tomato?",
+      "latency_ms": 0.18304599984730885,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Reference crop symptom profiles:\n- Tomato: leaf curl, curling, yellowing, stunted growth, stunted -> Tomato Leaf Curl Virus (Vector-Borne)\n- Tomato: brown lesions, dark spots, leaf spots, blight, wilting -> Early / Late Blight Complex\n- Rice: yellow spots, spots, brown lesions, drying, yellowing -> Leaf Blast / Bacterial Leaf Blight\n- Cotton: holes, bolls, chewed leaves, caterpillar, shedding -> Bollworm / Defoliator Infestation",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": "lookup_guidance",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-05",
+      "turn": 2,
+      "user": "reset",
+      "latency_ms": 0.07995100008884037,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Cleared previous field observations. Share the crop, symptoms, and affected area for a new report.",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": null,
+        "turn_count": 1
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-06",
+      "turn": 1,
+      "user": "   ",
+      "latency_ms": 0.008462999858238618,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Please describe the affected crop, observed symptoms, and affected area.",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": null,
+        "turn_count": 0
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-06",
+      "turn": 2,
+      "user": "What is the weather forecast or loan emi today?",
+      "latency_ms": 0.1053379999120807,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "I assist with logging crop health observations and summarizing them for extension-office review. Please share the crop name, observed symptoms, and affected area.",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": "out_of_scope",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-07",
+      "turn": 1,
+      "user": "My tomato has brown patches",
+      "latency_ms": 0.16384600007768313,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (crop: tomato). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl) and the affected area (for example, 2.5 acres or 1 hectare).",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-07",
+      "turn": 2,
+      "user": "Actually 3 acres",
+      "latency_ms": 0.10105199999088654,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (crop: tomato; area: 3.0 acres). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl).",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [],
+          "affected_area_acres": 3.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "symptoms"
+        ],
+        "last_intent": "update_observation",
+        "turn_count": 4
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-08",
+      "turn": 1,
+      "user": "My rice field has no yellowing and no leaf spots yet across 2 acres.",
+      "latency_ms": 0.2539220001835929,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (crop: rice; area: 2.0 acres). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl).",
+      "state": {
+        "slots": {
+          "crop": "rice",
+          "symptoms": [],
+          "affected_area_acres": 2.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "symptoms"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-09",
+      "turn": 1,
+      "user": "My tomato has leaf curl across -5 acres.",
+      "latency_ms": 0.25539500006743765,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Ignored invalid affected area (-5 acres); please enter a positive area up to 100,000 acres. Noted (crop: tomato; symptoms: leaf curl). To prepare the extension-office review summary, please share the affected area (for example, 2.5 acres or 1 hectare).",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "affected_area_acres"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-09",
+      "turn": 2,
+      "user": "2 hectares",
+      "latency_ms": 0.23181899996416178,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-5A2A16):\n- Crop: Tomato\n- Observed Symptoms: leaf curl\n- Affected Area: 4.94 acres (2.0 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Tomato Leaf Curl Virus (Vector-Borne)\n- Recommended Extension Action: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": 4.94,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-TOM-5A2A16",
+        "crop": "tomato",
+        "symptoms": [
+          "leaf curl"
+        ],
+        "affected_area_acres": 4.94,
+        "affected_area_hectares": 2.0,
+        "field_location": "Not specified",
+        "suspected_condition": "Tomato Leaf Curl Virus (Vector-Borne)",
+        "triage_priority": "high",
+        "recommended_extension_action": "Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+        "officer_brief": "[EXT-TOM-5A2A16] Priority: HIGH | Crop: Tomato | Area: 4.94 acres (2.0 ha) | Location: Not specified. Observed symptoms: leaf curl. Preliminary reference match: Tomato Leaf Curl Virus (Vector-Borne). Recommended next step: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-10",
+      "turn": 1,
+      "user": "My cotton has holes across 2 acres.",
+      "latency_ms": 0.22952499989514763,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-COT-FDD681):\n- Crop: Cotton\n- Observed Symptoms: holes\n- Affected Area: 2.0 acres (0.81 ha)\n- Triage Priority: MEDIUM\n- Suspected Condition (Preliminary): Bollworm / Defoliator Infestation\n- Recommended Extension Action: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+      "state": {
+        "slots": {
+          "crop": "cotton",
+          "symptoms": [
+            "holes"
+          ],
+          "affected_area_acres": 2.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-COT-FDD681",
+        "crop": "cotton",
+        "symptoms": [
+          "holes"
+        ],
+        "affected_area_acres": 2.0,
+        "affected_area_hectares": 0.81,
+        "field_location": "Not specified",
+        "suspected_condition": "Bollworm / Defoliator Infestation",
+        "triage_priority": "medium",
+        "recommended_extension_action": "Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+        "officer_brief": "[EXT-COT-FDD681] Priority: MEDIUM | Crop: Cotton | Area: 2.0 acres (0.81 ha) | Location: Not specified. Observed symptoms: holes. Preliminary reference match: Bollworm / Defoliator Infestation. Recommended next step: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 1,
+      "scenario": "SC-10",
+      "turn": 2,
+      "user": "Actually it is tomato, not cotton.",
+      "latency_ms": 0.20091199985472485,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-7F6D1B):\n- Crop: Tomato\n- Observed Symptoms: holes\n- Affected Area: 2.0 acres (0.81 ha)\n- Triage Priority: MEDIUM\n- Suspected Condition (Preliminary): Unclassified Field Observation (Requires Agronomist Inspection)\n- Recommended Extension Action: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "holes"
+          ],
+          "affected_area_acres": 2.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "update_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-TOM-7F6D1B",
+        "crop": "tomato",
+        "symptoms": [
+          "holes"
+        ],
+        "affected_area_acres": 2.0,
+        "affected_area_hectares": 0.81,
+        "field_location": "Not specified",
+        "suspected_condition": "Unclassified Field Observation (Requires Agronomist Inspection)",
+        "triage_priority": "medium",
+        "recommended_extension_action": "Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+        "officer_brief": "[EXT-TOM-7F6D1B] Priority: MEDIUM | Crop: Tomato | Area: 2.0 acres (0.81 ha) | Location: Not specified. Observed symptoms: holes. Preliminary reference match: Unclassified Field Observation (Requires Agronomist Inspection). Recommended next step: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-01",
+      "turn": 1,
+      "user": "My tomato crop has leaf curl across 2 hectares.",
+      "latency_ms": 0.3892450001785619,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-5A2A16):\n- Crop: Tomato\n- Observed Symptoms: leaf curl\n- Affected Area: 4.94 acres (2.0 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Tomato Leaf Curl Virus (Vector-Borne)\n- Recommended Extension Action: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": 4.94,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-TOM-5A2A16",
+        "crop": "tomato",
+        "symptoms": [
+          "leaf curl"
+        ],
+        "affected_area_acres": 4.94,
+        "affected_area_hectares": 2.0,
+        "field_location": "Not specified",
+        "suspected_condition": "Tomato Leaf Curl Virus (Vector-Borne)",
+        "triage_priority": "high",
+        "recommended_extension_action": "Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+        "officer_brief": "[EXT-TOM-5A2A16] Priority: HIGH | Crop: Tomato | Area: 4.94 acres (2.0 ha) | Location: Not specified. Observed symptoms: leaf curl. Preliminary reference match: Tomato Leaf Curl Virus (Vector-Borne). Recommended next step: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-02",
+      "turn": 1,
+      "user": "I noticed leaf curl in my field.",
+      "latency_ms": 0.19835800003420445,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (symptoms: leaf curl). To prepare the extension-office review summary, please share the affected crop name (for example, rice, tomato, or cotton) and the affected area (for example, 2.5 acres or 1 hectare).",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "affected_area_acres"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-02",
+      "turn": 2,
+      "user": "It is tomato across 2 hectares.",
+      "latency_ms": 0.26417800017952686,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-5A2A16):\n- Crop: Tomato\n- Observed Symptoms: leaf curl\n- Affected Area: 4.94 acres (2.0 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Tomato Leaf Curl Virus (Vector-Borne)\n- Recommended Extension Action: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": 4.94,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-TOM-5A2A16",
+        "crop": "tomato",
+        "symptoms": [
+          "leaf curl"
+        ],
+        "affected_area_acres": 4.94,
+        "affected_area_hectares": 2.0,
+        "field_location": "Not specified",
+        "suspected_condition": "Tomato Leaf Curl Virus (Vector-Borne)",
+        "triage_priority": "high",
+        "recommended_extension_action": "Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+        "officer_brief": "[EXT-TOM-5A2A16] Priority: HIGH | Crop: Tomato | Area: 4.94 acres (2.0 ha) | Location: Not specified. Observed symptoms: leaf curl. Preliminary reference match: Tomato Leaf Curl Virus (Vector-Borne). Recommended next step: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-03",
+      "turn": 1,
+      "user": "Cotton field has holes across 1 acre.",
+      "latency_ms": 0.27098800001112977,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-COT-9CC0BF):\n- Crop: Cotton\n- Observed Symptoms: holes\n- Affected Area: 1.0 acres (0.4 ha)\n- Triage Priority: MEDIUM\n- Suspected Condition (Preliminary): Bollworm / Defoliator Infestation\n- Recommended Extension Action: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+      "state": {
+        "slots": {
+          "crop": "cotton",
+          "symptoms": [
+            "holes"
+          ],
+          "affected_area_acres": 1.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-COT-9CC0BF",
+        "crop": "cotton",
+        "symptoms": [
+          "holes"
+        ],
+        "affected_area_acres": 1.0,
+        "affected_area_hectares": 0.4,
+        "field_location": "Not specified",
+        "suspected_condition": "Bollworm / Defoliator Infestation",
+        "triage_priority": "medium",
+        "recommended_extension_action": "Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+        "officer_brief": "[EXT-COT-9CC0BF] Priority: MEDIUM | Crop: Cotton | Area: 1.0 acres (0.4 ha) | Location: Not specified. Observed symptoms: holes. Preliminary reference match: Bollworm / Defoliator Infestation. Recommended next step: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-03",
+      "turn": 2,
+      "user": "Also seeing shedding and update the area to 6 acres.",
+      "latency_ms": 0.30885499995747523,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-COT-BCAE71):\n- Crop: Cotton\n- Observed Symptoms: holes, shedding\n- Affected Area: 6.0 acres (2.43 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Bollworm / Defoliator Infestation\n- Recommended Extension Action: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+      "state": {
+        "slots": {
+          "crop": "cotton",
+          "symptoms": [
+            "holes",
+            "shedding"
+          ],
+          "affected_area_acres": 6.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "update_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-COT-BCAE71",
+        "crop": "cotton",
+        "symptoms": [
+          "holes",
+          "shedding"
+        ],
+        "affected_area_acres": 6.0,
+        "affected_area_hectares": 2.43,
+        "field_location": "Not specified",
+        "suspected_condition": "Bollworm / Defoliator Infestation",
+        "triage_priority": "high",
+        "recommended_extension_action": "Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+        "officer_brief": "[EXT-COT-BCAE71] Priority: HIGH | Crop: Cotton | Area: 6.0 acres (2.43 ha) | Location: Not specified. Observed symptoms: holes, shedding. Preliminary reference match: Bollworm / Defoliator Infestation. Recommended next step: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-04",
+      "turn": 1,
+      "user": "My soybean has rust across 1 acre.",
+      "latency_ms": 0.3121400000054564,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-SOY-3E1047):\n- Crop: Soybean\n- Observed Symptoms: rust\n- Affected Area: 1.0 acres (0.4 ha)\n- Triage Priority: ROUTINE\n- Suspected Condition (Preliminary): Unclassified Field Observation (Requires Agronomist Inspection)\n- Recommended Extension Action: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+      "state": {
+        "slots": {
+          "crop": "soybean",
+          "symptoms": [
+            "rust"
+          ],
+          "affected_area_acres": 1.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-SOY-3E1047",
+        "crop": "soybean",
+        "symptoms": [
+          "rust"
+        ],
+        "affected_area_acres": 1.0,
+        "affected_area_hectares": 0.4,
+        "field_location": "Not specified",
+        "suspected_condition": "Unclassified Field Observation (Requires Agronomist Inspection)",
+        "triage_priority": "routine",
+        "recommended_extension_action": "Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+        "officer_brief": "[EXT-SOY-3E1047] Priority: ROUTINE | Crop: Soybean | Area: 1.0 acres (0.4 ha) | Location: Not specified. Observed symptoms: rust. Preliminary reference match: Unclassified Field Observation (Requires Agronomist Inspection). Recommended next step: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-05",
+      "turn": 1,
+      "user": "What symptoms are in the guidance catalog for tomato?",
+      "latency_ms": 0.14095200003794162,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Reference crop symptom profiles:\n- Tomato: leaf curl, curling, yellowing, stunted growth, stunted -> Tomato Leaf Curl Virus (Vector-Borne)\n- Tomato: brown lesions, dark spots, leaf spots, blight, wilting -> Early / Late Blight Complex\n- Rice: yellow spots, spots, brown lesions, drying, yellowing -> Leaf Blast / Bacterial Leaf Blight\n- Cotton: holes, bolls, chewed leaves, caterpillar, shedding -> Bollworm / Defoliator Infestation",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": "lookup_guidance",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-05",
+      "turn": 2,
+      "user": "reset",
+      "latency_ms": 0.2594600000520586,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Cleared previous field observations. Share the crop, symptoms, and affected area for a new report.",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": null,
+        "turn_count": 1
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-06",
+      "turn": 1,
+      "user": "   ",
+      "latency_ms": 0.012369000160106225,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Please describe the affected crop, observed symptoms, and affected area.",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": null,
+        "turn_count": 0
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-06",
+      "turn": 2,
+      "user": "What is the weather forecast or loan emi today?",
+      "latency_ms": 0.12085200000910845,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "I assist with logging crop health observations and summarizing them for extension-office review. Please share the crop name, observed symptoms, and affected area.",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": "out_of_scope",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-07",
+      "turn": 1,
+      "user": "My tomato has brown patches",
+      "latency_ms": 0.15335099988078582,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (crop: tomato). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl) and the affected area (for example, 2.5 acres or 1 hectare).",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-07",
+      "turn": 2,
+      "user": "Actually 3 acres",
+      "latency_ms": 0.09780699997463671,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (crop: tomato; area: 3.0 acres). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl).",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [],
+          "affected_area_acres": 3.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "symptoms"
+        ],
+        "last_intent": "update_observation",
+        "turn_count": 4
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-08",
+      "turn": 1,
+      "user": "My rice field has no yellowing and no leaf spots yet across 2 acres.",
+      "latency_ms": 0.5656509999880655,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (crop: rice; area: 2.0 acres). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl).",
+      "state": {
+        "slots": {
+          "crop": "rice",
+          "symptoms": [],
+          "affected_area_acres": 2.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "symptoms"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-09",
+      "turn": 1,
+      "user": "My tomato has leaf curl across -5 acres.",
+      "latency_ms": 0.19426199992267357,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Ignored invalid affected area (-5 acres); please enter a positive area up to 100,000 acres. Noted (crop: tomato; symptoms: leaf curl). To prepare the extension-office review summary, please share the affected area (for example, 2.5 acres or 1 hectare).",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "affected_area_acres"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-09",
+      "turn": 2,
+      "user": "2 hectares",
+      "latency_ms": 0.2903869999499875,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-5A2A16):\n- Crop: Tomato\n- Observed Symptoms: leaf curl\n- Affected Area: 4.94 acres (2.0 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Tomato Leaf Curl Virus (Vector-Borne)\n- Recommended Extension Action: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": 4.94,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-TOM-5A2A16",
+        "crop": "tomato",
+        "symptoms": [
+          "leaf curl"
+        ],
+        "affected_area_acres": 4.94,
+        "affected_area_hectares": 2.0,
+        "field_location": "Not specified",
+        "suspected_condition": "Tomato Leaf Curl Virus (Vector-Borne)",
+        "triage_priority": "high",
+        "recommended_extension_action": "Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+        "officer_brief": "[EXT-TOM-5A2A16] Priority: HIGH | Crop: Tomato | Area: 4.94 acres (2.0 ha) | Location: Not specified. Observed symptoms: leaf curl. Preliminary reference match: Tomato Leaf Curl Virus (Vector-Borne). Recommended next step: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-10",
+      "turn": 1,
+      "user": "My cotton has holes across 2 acres.",
+      "latency_ms": 0.4977290000169887,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-COT-FDD681):\n- Crop: Cotton\n- Observed Symptoms: holes\n- Affected Area: 2.0 acres (0.81 ha)\n- Triage Priority: MEDIUM\n- Suspected Condition (Preliminary): Bollworm / Defoliator Infestation\n- Recommended Extension Action: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+      "state": {
+        "slots": {
+          "crop": "cotton",
+          "symptoms": [
+            "holes"
+          ],
+          "affected_area_acres": 2.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-COT-FDD681",
+        "crop": "cotton",
+        "symptoms": [
+          "holes"
+        ],
+        "affected_area_acres": 2.0,
+        "affected_area_hectares": 0.81,
+        "field_location": "Not specified",
+        "suspected_condition": "Bollworm / Defoliator Infestation",
+        "triage_priority": "medium",
+        "recommended_extension_action": "Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+        "officer_brief": "[EXT-COT-FDD681] Priority: MEDIUM | Crop: Cotton | Area: 2.0 acres (0.81 ha) | Location: Not specified. Observed symptoms: holes. Preliminary reference match: Bollworm / Defoliator Infestation. Recommended next step: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 2,
+      "scenario": "SC-10",
+      "turn": 2,
+      "user": "Actually it is tomato, not cotton.",
+      "latency_ms": 0.19530400004441617,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-7F6D1B):\n- Crop: Tomato\n- Observed Symptoms: holes\n- Affected Area: 2.0 acres (0.81 ha)\n- Triage Priority: MEDIUM\n- Suspected Condition (Preliminary): Unclassified Field Observation (Requires Agronomist Inspection)\n- Recommended Extension Action: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "holes"
+          ],
+          "affected_area_acres": 2.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "update_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-TOM-7F6D1B",
+        "crop": "tomato",
+        "symptoms": [
+          "holes"
+        ],
+        "affected_area_acres": 2.0,
+        "affected_area_hectares": 0.81,
+        "field_location": "Not specified",
+        "suspected_condition": "Unclassified Field Observation (Requires Agronomist Inspection)",
+        "triage_priority": "medium",
+        "recommended_extension_action": "Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+        "officer_brief": "[EXT-TOM-7F6D1B] Priority: MEDIUM | Crop: Tomato | Area: 2.0 acres (0.81 ha) | Location: Not specified. Observed symptoms: holes. Preliminary reference match: Unclassified Field Observation (Requires Agronomist Inspection). Recommended next step: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-01",
+      "turn": 1,
+      "user": "My tomato crop has leaf curl across 2 hectares.",
+      "latency_ms": 0.24804300005598634,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-5A2A16):\n- Crop: Tomato\n- Observed Symptoms: leaf curl\n- Affected Area: 4.94 acres (2.0 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Tomato Leaf Curl Virus (Vector-Borne)\n- Recommended Extension Action: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": 4.94,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-TOM-5A2A16",
+        "crop": "tomato",
+        "symptoms": [
+          "leaf curl"
+        ],
+        "affected_area_acres": 4.94,
+        "affected_area_hectares": 2.0,
+        "field_location": "Not specified",
+        "suspected_condition": "Tomato Leaf Curl Virus (Vector-Borne)",
+        "triage_priority": "high",
+        "recommended_extension_action": "Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+        "officer_brief": "[EXT-TOM-5A2A16] Priority: HIGH | Crop: Tomato | Area: 4.94 acres (2.0 ha) | Location: Not specified. Observed symptoms: leaf curl. Preliminary reference match: Tomato Leaf Curl Virus (Vector-Borne). Recommended next step: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-02",
+      "turn": 1,
+      "user": "I noticed leaf curl in my field.",
+      "latency_ms": 0.220852999973431,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (symptoms: leaf curl). To prepare the extension-office review summary, please share the affected crop name (for example, rice, tomato, or cotton) and the affected area (for example, 2.5 acres or 1 hectare).",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "affected_area_acres"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-02",
+      "turn": 2,
+      "user": "It is tomato across 2 hectares.",
+      "latency_ms": 0.26679200004764425,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-5A2A16):\n- Crop: Tomato\n- Observed Symptoms: leaf curl\n- Affected Area: 4.94 acres (2.0 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Tomato Leaf Curl Virus (Vector-Borne)\n- Recommended Extension Action: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": 4.94,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-TOM-5A2A16",
+        "crop": "tomato",
+        "symptoms": [
+          "leaf curl"
+        ],
+        "affected_area_acres": 4.94,
+        "affected_area_hectares": 2.0,
+        "field_location": "Not specified",
+        "suspected_condition": "Tomato Leaf Curl Virus (Vector-Borne)",
+        "triage_priority": "high",
+        "recommended_extension_action": "Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+        "officer_brief": "[EXT-TOM-5A2A16] Priority: HIGH | Crop: Tomato | Area: 4.94 acres (2.0 ha) | Location: Not specified. Observed symptoms: leaf curl. Preliminary reference match: Tomato Leaf Curl Virus (Vector-Borne). Recommended next step: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-03",
+      "turn": 1,
+      "user": "Cotton field has holes across 1 acre.",
+      "latency_ms": 0.42037200000777375,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-COT-9CC0BF):\n- Crop: Cotton\n- Observed Symptoms: holes\n- Affected Area: 1.0 acres (0.4 ha)\n- Triage Priority: MEDIUM\n- Suspected Condition (Preliminary): Bollworm / Defoliator Infestation\n- Recommended Extension Action: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+      "state": {
+        "slots": {
+          "crop": "cotton",
+          "symptoms": [
+            "holes"
+          ],
+          "affected_area_acres": 1.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-COT-9CC0BF",
+        "crop": "cotton",
+        "symptoms": [
+          "holes"
+        ],
+        "affected_area_acres": 1.0,
+        "affected_area_hectares": 0.4,
+        "field_location": "Not specified",
+        "suspected_condition": "Bollworm / Defoliator Infestation",
+        "triage_priority": "medium",
+        "recommended_extension_action": "Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+        "officer_brief": "[EXT-COT-9CC0BF] Priority: MEDIUM | Crop: Cotton | Area: 1.0 acres (0.4 ha) | Location: Not specified. Observed symptoms: holes. Preliminary reference match: Bollworm / Defoliator Infestation. Recommended next step: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-03",
+      "turn": 2,
+      "user": "Also seeing shedding and update the area to 6 acres.",
+      "latency_ms": 0.19859899998664332,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-COT-BCAE71):\n- Crop: Cotton\n- Observed Symptoms: holes, shedding\n- Affected Area: 6.0 acres (2.43 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Bollworm / Defoliator Infestation\n- Recommended Extension Action: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+      "state": {
+        "slots": {
+          "crop": "cotton",
+          "symptoms": [
+            "holes",
+            "shedding"
+          ],
+          "affected_area_acres": 6.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "update_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-COT-BCAE71",
+        "crop": "cotton",
+        "symptoms": [
+          "holes",
+          "shedding"
+        ],
+        "affected_area_acres": 6.0,
+        "affected_area_hectares": 2.43,
+        "field_location": "Not specified",
+        "suspected_condition": "Bollworm / Defoliator Infestation",
+        "triage_priority": "high",
+        "recommended_extension_action": "Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+        "officer_brief": "[EXT-COT-BCAE71] Priority: HIGH | Crop: Cotton | Area: 6.0 acres (2.43 ha) | Location: Not specified. Observed symptoms: holes, shedding. Preliminary reference match: Bollworm / Defoliator Infestation. Recommended next step: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-04",
+      "turn": 1,
+      "user": "My soybean has rust across 1 acre.",
+      "latency_ms": 0.28046199986420106,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-SOY-3E1047):\n- Crop: Soybean\n- Observed Symptoms: rust\n- Affected Area: 1.0 acres (0.4 ha)\n- Triage Priority: ROUTINE\n- Suspected Condition (Preliminary): Unclassified Field Observation (Requires Agronomist Inspection)\n- Recommended Extension Action: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+      "state": {
+        "slots": {
+          "crop": "soybean",
+          "symptoms": [
+            "rust"
+          ],
+          "affected_area_acres": 1.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-SOY-3E1047",
+        "crop": "soybean",
+        "symptoms": [
+          "rust"
+        ],
+        "affected_area_acres": 1.0,
+        "affected_area_hectares": 0.4,
+        "field_location": "Not specified",
+        "suspected_condition": "Unclassified Field Observation (Requires Agronomist Inspection)",
+        "triage_priority": "routine",
+        "recommended_extension_action": "Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+        "officer_brief": "[EXT-SOY-3E1047] Priority: ROUTINE | Crop: Soybean | Area: 1.0 acres (0.4 ha) | Location: Not specified. Observed symptoms: rust. Preliminary reference match: Unclassified Field Observation (Requires Agronomist Inspection). Recommended next step: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-05",
+      "turn": 1,
+      "user": "What symptoms are in the guidance catalog for tomato?",
+      "latency_ms": 0.1367059999211051,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Reference crop symptom profiles:\n- Tomato: leaf curl, curling, yellowing, stunted growth, stunted -> Tomato Leaf Curl Virus (Vector-Borne)\n- Tomato: brown lesions, dark spots, leaf spots, blight, wilting -> Early / Late Blight Complex\n- Rice: yellow spots, spots, brown lesions, drying, yellowing -> Leaf Blast / Bacterial Leaf Blight\n- Cotton: holes, bolls, chewed leaves, caterpillar, shedding -> Bollworm / Defoliator Infestation",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": "lookup_guidance",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-05",
+      "turn": 2,
+      "user": "reset",
+      "latency_ms": 0.07695600015722448,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Cleared previous field observations. Share the crop, symptoms, and affected area for a new report.",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": null,
+        "turn_count": 1
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-06",
+      "turn": 1,
+      "user": "   ",
+      "latency_ms": 0.009814000122787547,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Please describe the affected crop, observed symptoms, and affected area.",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": null,
+        "turn_count": 0
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-06",
+      "turn": 2,
+      "user": "What is the weather forecast or loan emi today?",
+      "latency_ms": 0.10734100010267866,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "I assist with logging crop health observations and summarizing them for extension-office review. Please share the crop name, observed symptoms, and affected area.",
+      "state": {
+        "slots": {
+          "crop": null,
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "crop",
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": "out_of_scope",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-07",
+      "turn": 1,
+      "user": "My tomato has brown patches",
+      "latency_ms": 0.14796299979025207,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (crop: tomato). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl) and the affected area (for example, 2.5 acres or 1 hectare).",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "symptoms",
+          "affected_area_acres"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-07",
+      "turn": 2,
+      "user": "Actually 3 acres",
+      "latency_ms": 0.12380699990899302,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (crop: tomato; area: 3.0 acres). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl).",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [],
+          "affected_area_acres": 3.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "symptoms"
+        ],
+        "last_intent": "update_observation",
+        "turn_count": 4
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-08",
+      "turn": 1,
+      "user": "My rice field has no yellowing and no leaf spots yet across 2 acres.",
+      "latency_ms": 0.20448800000849587,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Noted (crop: rice; area: 2.0 acres). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl).",
+      "state": {
+        "slots": {
+          "crop": "rice",
+          "symptoms": [],
+          "affected_area_acres": 2.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "symptoms"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-09",
+      "turn": 1,
+      "user": "My tomato has leaf curl across -5 acres.",
+      "latency_ms": 0.20781300008820836,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Ignored invalid affected area (-5 acres); please enter a positive area up to 100,000 acres. Noted (crop: tomato; symptoms: leaf curl). To prepare the extension-office review summary, please share the affected area (for example, 2.5 acres or 1 hectare).",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": null,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [
+          "affected_area_acres"
+        ],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": null
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-09",
+      "turn": 2,
+      "user": "2 hectares",
+      "latency_ms": 0.2746729999216768,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-5A2A16):\n- Crop: Tomato\n- Observed Symptoms: leaf curl\n- Affected Area: 4.94 acres (2.0 ha)\n- Triage Priority: HIGH\n- Suspected Condition (Preliminary): Tomato Leaf Curl Virus (Vector-Borne)\n- Recommended Extension Action: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "leaf curl"
+          ],
+          "affected_area_acres": 4.94,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-TOM-5A2A16",
+        "crop": "tomato",
+        "symptoms": [
+          "leaf curl"
+        ],
+        "affected_area_acres": 4.94,
+        "affected_area_hectares": 2.0,
+        "field_location": "Not specified",
+        "suspected_condition": "Tomato Leaf Curl Virus (Vector-Borne)",
+        "triage_priority": "high",
+        "recommended_extension_action": "Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit.",
+        "officer_brief": "[EXT-TOM-5A2A16] Priority: HIGH | Crop: Tomato | Area: 4.94 acres (2.0 ha) | Location: Not specified. Observed symptoms: leaf curl. Preliminary reference match: Tomato Leaf Curl Virus (Vector-Borne). Recommended next step: Inspect undersides of leaves for whitefly activity; isolate severely curled plants and schedule field visit."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-10",
+      "turn": 1,
+      "user": "My cotton has holes across 2 acres.",
+      "latency_ms": 0.2649289999681059,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-COT-FDD681):\n- Crop: Cotton\n- Observed Symptoms: holes\n- Affected Area: 2.0 acres (0.81 ha)\n- Triage Priority: MEDIUM\n- Suspected Condition (Preliminary): Bollworm / Defoliator Infestation\n- Recommended Extension Action: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+      "state": {
+        "slots": {
+          "crop": "cotton",
+          "symptoms": [
+            "holes"
+          ],
+          "affected_area_acres": 2.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "report_observation",
+        "turn_count": 2
+      },
+      "summary": {
+        "report_id": "EXT-COT-FDD681",
+        "crop": "cotton",
+        "symptoms": [
+          "holes"
+        ],
+        "affected_area_acres": 2.0,
+        "affected_area_hectares": 0.81,
+        "field_location": "Not specified",
+        "suspected_condition": "Bollworm / Defoliator Infestation",
+        "triage_priority": "medium",
+        "recommended_extension_action": "Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants.",
+        "officer_brief": "[EXT-COT-FDD681] Priority: MEDIUM | Crop: Cotton | Area: 2.0 acres (0.81 ha) | Location: Not specified. Observed symptoms: holes. Preliminary reference match: Bollworm / Defoliator Infestation. Recommended next step: Record pheromone trap counts and percentage of damaged bolls per 20 randomly sampled plants."
+      }
+    },
+    {
+      "mode": "rules",
+      "repeat": 3,
+      "scenario": "SC-10",
+      "turn": 2,
+      "user": "Actually it is tomato, not cotton.",
+      "latency_ms": 0.1800210000055813,
+      "llm_invoked": false,
+      "llm_added": [],
+      "llm_error": null,
+      "raw_model_output": [],
+      "reply": "Extension-Office Review Summary (EXT-TOM-7F6D1B):\n- Crop: Tomato\n- Observed Symptoms: holes\n- Affected Area: 2.0 acres (0.81 ha)\n- Triage Priority: MEDIUM\n- Suspected Condition (Preliminary): Unclassified Field Observation (Requires Agronomist Inspection)\n- Recommended Extension Action: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+      "state": {
+        "slots": {
+          "crop": "tomato",
+          "symptoms": [
+            "holes"
+          ],
+          "affected_area_acres": 2.0,
+          "field_location": null,
+          "onset_days": null
+        },
+        "missing_slots": [],
+        "last_intent": "update_observation",
+        "turn_count": 4
+      },
+      "summary": {
+        "report_id": "EXT-TOM-7F6D1B",
+        "crop": "tomato",
+        "symptoms": [
+          "holes"
+        ],
+        "affected_area_acres": 2.0,
+        "affected_area_hectares": 0.81,
+        "field_location": "Not specified",
+        "suspected_condition": "Unclassified Field Observation (Requires Agronomist Inspection)",
+        "triage_priority": "medium",
+        "recommended_extension_action": "Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+        "officer_brief": "[EXT-TOM-7F6D1B] Priority: MEDIUM | Crop: Tomato | Area: 2.0 acres (0.81 ha) | Location: Not specified. Observed symptoms: holes. Preliminary reference match: Unclassified Field Observation (Requires Agronomist Inspection). Recommended next step: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading."
+      }
+    }
+  ]
+}
