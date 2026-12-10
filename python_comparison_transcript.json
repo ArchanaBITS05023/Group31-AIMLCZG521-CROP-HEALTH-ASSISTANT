@@ -1,0 +1,54 @@
+[
+  {
+    "turn": 1,
+    "user": "My tomato has brown patches",
+    "trad_reply": "Noted (crop: tomato). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl) and the affected area (for example, 2.5 acres or 1 hectare).",
+    "trad_slots": {
+      "crop": "tomato",
+      "symptoms": [],
+      "affected_area_acres": null,
+      "field_location": null,
+      "onset_days": null
+    },
+    "hybrid_reply": "Noted (crop: tomato; symptoms: brown patches). To prepare the extension-office review summary, please share the affected area (for example, 2.5 acres or 1 hectare).",
+    "hybrid_slots": {
+      "crop": "tomato",
+      "symptoms": [
+        "brown patches"
+      ],
+      "affected_area_acres": null,
+      "field_location": null,
+      "onset_days": null
+    },
+    "used_llm": true,
+    "llm_added": [
+      "symptoms"
+    ],
+    "last_error": null
+  },
+  {
+    "turn": 2,
+    "user": "Actually 3 acres",
+    "trad_reply": "Noted (crop: tomato; area: 3.0 acres). To prepare the extension-office review summary, please share the observed symptoms (for example, yellowing, leaf spots, or leaf curl).",
+    "trad_slots": {
+      "crop": "tomato",
+      "symptoms": [],
+      "affected_area_acres": 3.0,
+      "field_location": null,
+      "onset_days": null
+    },
+    "hybrid_reply": "Extension-Office Review Summary (EXT-TOM-69A0F0):\n- Crop: Tomato\n- Observed Symptoms: brown patches\n- Affected Area: 3.0 acres (1.21 ha)\n- Triage Priority: MEDIUM\n- Suspected Condition (Preliminary): Unclassified Field Observation (Requires Agronomist Inspection)\n- Recommended Extension Action: Conduct physical field inspection, photograph leaf/stem symptoms, and collect soil/tissue samples if spreading.",
+    "hybrid_slots": {
+      "crop": "tomato",
+      "symptoms": [
+        "brown patches"
+      ],
+      "affected_area_acres": 3.0,
+      "field_location": null,
+      "onset_days": null
+    },
+    "used_llm": false,
+    "llm_added": [],
+    "last_error": null
+  }
+]
